@@ -48,6 +48,7 @@ Thumbs.db
 
 # Ralph TUI runtime (all user-specific state)
 .ralph-tui/
+.ralph-output/
 .envrc
 
 # Local examples and test files
